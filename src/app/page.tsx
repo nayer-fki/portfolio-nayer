@@ -51,7 +51,7 @@ export default function Home() {
               <div className="grid grid-cols-3 gap-2 p-3 pb-1 pt-4 text-center">
                 <div><strong className="block text-lg text-white">16</strong><span className="text-[11px] text-slate-400">Projects</span></div>
                 <div className="border-x border-white/10"><strong className="block text-lg text-white">9</strong><span className="text-[11px] text-slate-400">Certificates</span></div>
-                <div><strong className="block text-lg text-white">4</strong><span className="text-[11px] text-slate-400">Core areas</span></div>
+                <div><strong className="block text-lg text-white">{expertise.length}</strong><span className="text-[11px] text-slate-400">Core areas</span></div>
               </div>
             </div>
           </div>
@@ -141,6 +141,19 @@ export default function Home() {
                 <div><p className="font-medium text-slate-200">{experience.role}</p><p className="mt-2 text-sm leading-6 text-slate-400">{experience.highlights[0]}</p></div>
               </article>
             ))}
+          </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="education-title" className="mx-auto max-w-6xl px-6 pt-20">
+        <p className="eyebrow">Education</p>
+        <div className="surface-card mt-4 flex items-start gap-4 rounded-2xl p-6">
+          <Image src="/images/education/itbs.png" alt="" width={52} height={52} className="h-12 w-12 shrink-0 rounded-lg bg-white object-contain p-1" />
+          <div>
+            <h2 id="education-title" className="text-2xl font-semibold text-white">National Engineering Degree in Applied Sciences and Technology</h2>
+            <p className="mt-2 text-slate-300">IT Business School (ITBS) · Nabeul, Tunisia</p>
+            <p className="mt-2 text-sm text-slate-400">Computer Science · Network, Services and Application Engineering</p>
+            <p className="mt-2 text-sm text-slate-400">Awarded <time dateTime="2026-09-30">September 30, 2026</time></p>
           </div>
         </div>
       </section>

@@ -305,10 +305,36 @@ export const projects: Project[] = [
 export const experiences: Experience[] = [
   {
     company: "Omnixis AI",
+    role: "Software and AI Engineer",
+    type: "Current role",
+    location: "Remote",
+    period: "September 2026 – Present",
+    logo: "/images/companies/omnixis.png",
+    highlights: [
+      "Build AI voice agents for phone calls and connect them to knowledge imported from customer websites",
+      "Develop call workflows and usage controls across the FastAPI backend and Next.js frontend",
+    ],
+    stack: ["FastAPI", "Next.js", "Python", "TypeScript", "Docker", "CI/CD", "Azure", "Cloudflare"],
+  },
+  {
+    company: "DevWise",
+    role: "DevOps and Software Engineer",
+    type: "Project role",
+    location: "Nabeul, Tunisia",
+    period: "August 2026 – September 2026",
+    logo: "/images/companies/devwise.png",
+    highlights: [
+      "Continued the DevWiseOps work from the final-year internship, applying GitOps practices across product teams",
+      "Maintained delivery pipelines, runtime monitoring, and automated tests for the platform",
+    ],
+    stack: ["DevSecOps", "GitOps", "GitLab CI/CD", "K3s", "Terraform", "Spring Boot", "Angular", "Observability"],
+  },
+  {
+    company: "Omnixis AI",
     role: "Software and AI Engineering Intern",
     type: "Internship",
     location: "Remote",
-    period: "August 2026 – Present",
+    period: "August 2026 – September 2026",
     logo: "/images/companies/omnixis.png",
     highlights: [
       "Delivered production features across a FastAPI backend and Next.js frontend for an AI-powered voice-calling platform",
@@ -514,6 +540,11 @@ export const expertise = [
     title: "Cloud and Infrastructure",
     description: "Cloud environments designed with environment isolation, observability, networking, and security in mind.",
     skills: ["OVHcloud", "GCP", "AWS", "Kubernetes", "Prometheus", "Grafana"],
+  },
+  {
+    title: "AI Voice Agents",
+    description: "At Omnixis AI, I build voice agents that use website content to answer questions over the phone.",
+    skills: ["Conversational AI", "Knowledge ingestion", "Telephony", "FastAPI"],
   },
   {
     title: "Software Engineering",
