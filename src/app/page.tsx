@@ -25,14 +25,17 @@ export default function Home() {
             </div>
             <p className="eyebrow">DevOps & Software Engineer</p>
             <h1 className="text-balance mt-4 max-w-4xl text-5xl font-semibold tracking-[-0.04em] text-white sm:text-6xl lg:text-7xl">
-              I build reliable systems and software that teams can trust.
+              I built DevWiseOps to track releases across four products.
             </h1>
             <p className="mt-6 max-w-2xl text-lg leading-8 text-slate-300">
-              I am Nayer Fki, a DevOps and software engineer building cloud infrastructure, GitOps delivery systems, observable platforms, and maintainable full-stack applications.
+              DevWiseOps brings GitLab pipelines and Kubernetes workloads into one view, so teams can see what shipped and what’s running.
+            </p>
+            <p className="mt-4 max-w-2xl text-lg leading-8 text-slate-300">
+              At Omnixis AI, I now build voice agents that answer callers’ questions using information from customers’ websites.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
-              <Link href="/#projects" className="inline-flex items-center gap-2 rounded-lg bg-blue-500 px-5 py-3 text-sm font-semibold text-white transition hover:bg-blue-400">
-                View my work <Arrow />
+              <Link href="/projects/devwiseops" className="inline-flex items-center gap-2 rounded-lg bg-blue-500 px-5 py-3 text-sm font-semibold text-white transition hover:bg-blue-400">
+                Explore DevWiseOps <Arrow />
               </Link>
               <a href="/Nayer_Fki_CV.pdf" className="rounded-lg border border-white/15 bg-white/5 px-5 py-3 text-sm font-semibold text-white transition hover:border-white/25 hover:bg-white/10">
                 Download resume
